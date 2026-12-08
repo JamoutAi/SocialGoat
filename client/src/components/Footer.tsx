@@ -77,11 +77,14 @@ export default function Footer() {
                 Let's Talk
               </button>
             </Link>
+            {/* Badge PNGs are served from our own /images rather than
+                hot-linked from productionhelp.io, so the footer cannot break
+                if they move or rename the file. Re-download if they restyle it. */}
             <div style={{ marginTop: "1.5rem" }}>
               <a href="https://productionhelp.io/crew/the-social-goat/" target="_blank" rel="noopener" title="ProductionHelp.io Approved Vendor">
                 <img
-                  src="https://productionhelp.io/badge/ph-approved-vendor-200.png"
-                  srcSet="https://productionhelp.io/badge/ph-approved-vendor-200@2x.png 2x"
+                  src="/images/productionhelp-approved-vendor.png"
+                  srcSet="/images/productionhelp-approved-vendor-2x.png 2x"
                   width={200}
                   height={238}
                   alt="ProductionHelp.io Approved Vendor"
