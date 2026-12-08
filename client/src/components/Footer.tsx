@@ -77,16 +77,16 @@ export default function Footer() {
                 Let's Talk
               </button>
             </Link>
-            {/* Badge PNGs are served from our own /images rather than
-                hot-linked from productionhelp.io, so the footer cannot break
-                if they move or rename the file. Re-download if they restyle it. */}
+            {/* Badge is served from our own /images rather than hot-linked from
+                productionhelp.io, so the footer cannot break if they move or
+                rename the file. Displayed at 100px from the 200px PNG, which
+                makes that file the retina asset, so no srcSet is needed. */}
             <div style={{ marginTop: "1.5rem" }}>
               <a href="https://productionhelp.io/crew/the-social-goat/" target="_blank" rel="noopener" title="ProductionHelp.io Approved Vendor">
                 <img
                   src="/images/productionhelp-approved-vendor.png"
-                  srcSet="/images/productionhelp-approved-vendor-2x.png 2x"
-                  width={200}
-                  height={238}
+                  width={100}
+                  height={119}
                   alt="ProductionHelp.io Approved Vendor"
                   loading="lazy"
                   decoding="async"
