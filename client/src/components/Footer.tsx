@@ -77,6 +77,20 @@ export default function Footer() {
                 Let's Talk
               </button>
             </Link>
+            <div style={{ marginTop: "1.5rem" }}>
+              <a href="https://productionhelp.io/crew/the-social-goat/" target="_blank" rel="noopener" title="ProductionHelp.io Approved Vendor">
+                <img
+                  src="https://productionhelp.io/badge/ph-approved-vendor-200.png"
+                  srcSet="https://productionhelp.io/badge/ph-approved-vendor-200@2x.png 2x"
+                  width={200}
+                  height={238}
+                  alt="ProductionHelp.io Approved Vendor"
+                  loading="lazy"
+                  decoding="async"
+                  style={{ border: 0, maxWidth: "100%", height: "auto" }}
+                />
+              </a>
+            </div>
           </div>
         </div>
 
